@@ -1,6 +1,6 @@
 cask "fuel-gauge" do
-  version "0.2.1"
-  sha256 "43f4ff13e9b0b72e2f3931600134a2356dcbf624f18a1301937ee2234e0c4466"
+  version "0.2.2"
+  sha256 "39384146ab5ea72530784ef04f3ab54c8fbcc786b8e000283e143317a85d6952"
 
   url "https://github.com/papagno/fuel-gauge/releases/download/v#{version}/FuelGauge-#{version}.zip"
   name "Fuel Gauge"
